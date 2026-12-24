@@ -366,6 +366,10 @@ use. See [`LICENSE`](LICENSE) for the full disclaimer.
 
 See [`CITATION.cff`](CITATION.cff).
 
+The archived software is on Zenodo:
+[10.5281/zenodo.25615623](https://doi.org/10.5281/zenodo.25615623).
+This DOI always leads to the newest version.
+
 ```bibtex
 @inproceedings{yeddula2026digitalthread,
   title     = {Accelerating the Digital Thread in Heavy Machinery using Power BI and NLP to Mitigate Bottlenecks in the Engineering Change Management (ECM) Lifecycle},
