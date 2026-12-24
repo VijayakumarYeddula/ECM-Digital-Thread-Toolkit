@@ -12,9 +12,11 @@ from __future__ import annotations
 import pandas as pd
 
 SOURCE = (
-    "Yeddula, Shaikh, Choksi, ICCBI-2026 proceedings, pp. 655-663, "
-    "ISBN 979-8-3315-6379-0"
+    "Yeddula, Shaikh, Choksi, ICCBI-2026 proceedings, pp. 1127-1135 (DVD edition pp. 655-663), "
+    "DOI 10.1109/ICCBI68589.2026.11619826"
 )
+
+# Page numbers in this file's comments are those printed in the DVD edition.
 
 # Table 1 - ECM Performance Metrics Before and After Implementation (p. 660).
 TABLE1 = pd.DataFrame(

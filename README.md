@@ -12,7 +12,9 @@ Companion implementation for:
 > Lifecycle**
 > Yeddula, V.R., Shaikh, S.S., Choksi, H.A. — *Proceedings of the 5th
 > International Conference on Computer Networks, Big Data and IoT
-> (ICCBI-2026)*, pp. 655–663. ISBN 979-8-3315-6379-0.
+> (ICCBI-2026)*, pp. 1127–1135.
+> DOI: [10.1109/ICCBI68589.2026.11619826](https://doi.org/10.1109/ICCBI68589.2026.11619826).
+> The DVD edition prints the same paper as pp. 655–663 (ISBN 979-8-3315-6379-0).
 
 ```
 python scripts/run_all.py
@@ -169,8 +171,8 @@ ecm-digital-thread-toolkit/
 Requires Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/yeddula-research/ecm-digital-thread-toolkit.git
-cd ecm-digital-thread-toolkit
+git clone https://github.com/VijayakumarYeddula/ECM-Digital-Thread-Toolkit.git
+cd ECM-Digital-Thread-Toolkit
 python -m venv .venv && source .venv/bin/activate      # optional but recommended
 pip install -r requirements.txt
 
@@ -368,12 +370,17 @@ See [`CITATION.cff`](CITATION.cff).
 @inproceedings{yeddula2026digitalthread,
   title     = {Accelerating the Digital Thread in Heavy Machinery using Power BI and NLP to Mitigate Bottlenecks in the Engineering Change Management (ECM) Lifecycle},
   author    = {Yeddula, Vijayakumar Reddy and Shaikh, Shahnawaz Shakil and Choksi, Harshal Amit},
-  booktitle = {Proceedings of the 5th International Conference on Computer Networks, Big Data and IoT (ICCBI-2026)},
-  pages     = {655--663},
+  booktitle = {2026 5th International Conference on Computer Networks, Big Data and IoT (ICCBI)},
+  pages     = {1127--1135},
   year      = {2026},
-  isbn      = {979-8-3315-6379-0}
+  doi       = {10.1109/ICCBI68589.2026.11619826}
 }
 ```
+
+## Used this toolkit?
+
+Please [tell us how you used it](https://github.com/VijayakumarYeddula/ECM-Digital-Thread-Toolkit/issues/new?template=used-this-toolkit.yml),
+including what did not work. Issues are public, so leave out confidential data.
 
 ## Contributing
 
